@@ -37,5 +37,10 @@ Each item sits on its own line in `index.html`, so the easy way to add one is to
 
 Use `&amp;` for "&" in text.
 
+## After changing `css/style.css` or `js/main.js`
+Phones and iPads keep an old copy of these files for a while. In `index.html`, bump the
+number in `css/style.css?v=2` (or `js/main.js?v=2`) to `v=3`, `v=4`… so every device fetches
+the new version right away. Text and photo edits in `index.html` don't need this.
+
 ## Previewing before you commit
 On the edit screen, the **Preview** tab shows the changed lines. To see the whole page, open `index.html` from a downloaded copy of the repo in your browser.
