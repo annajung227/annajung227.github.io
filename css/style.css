@@ -216,3 +216,6 @@ footer a{color:#fff;text-underline-offset:3px}
   .ov .aw{font-size:12px!important}
   .hint{display:none}
 }
+
+/* Tablets (iPad portrait): put section titles above the content so text isn't squeezed into a narrow column */
+@media(max-width:900px){.sec{grid-template-columns:1fr;gap:18px}html{scroll-padding-top:110px}}
